@@ -40,5 +40,5 @@ form.addEventListener("submit", function(e){
     }];
 
     alert("Formulário Enviado!");
-    alert(JSON.stringify(informações,null,));
+    alert(JSON.stringify(informações,null,  ));
 });
