@@ -1,3 +1,7 @@
+body {
+    background-color: rgb(243, 170, 170);
+}
+
 nav {
  display: flex;
     justify-content: space-around;
@@ -32,6 +36,7 @@ select {
     border-radius: 25px;
     margin: 5px;
     padding: 10px;
+    background-color: rgb(184, 88, 88);
 }
 
 h3{
@@ -52,4 +57,13 @@ h3{
     background-color: rgb(184, 88, 88);
     color: white;
     border-color: rgb(184, 88, 88);
+}
+.image {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#ims {
+    border: 5px solid rgb(184, 88, 88) ;
+    border-radius: 25px;
 }
